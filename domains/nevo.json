@@ -8,13 +8,13 @@
 
   "target": {
     "A": {
-       "name": "@", 
-       "value": "216.198.79.1"
-     },
+      "name": "nevo",
+      "value": ["216.198.79.1"]
+    },
     "TXT": {
-       "name": "_vercel",
-       "value": "vc-domain-verify=nevo.is-a-good.dev,5e67d85dfc2fd9675422"
-     }
+      "name": "_vercel",
+      "value": "vc-domain-verify=nevo.is-a-good.dev,5e67d85dfc2fd9675422"
+    }
   },
 
   "proxied": false
