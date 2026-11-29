@@ -1,0 +1,14 @@
+{
+  "repo": "https://github.com/pyz24/pyz24.github.io",
+  "owner": {
+    "username": "pyz24",
+    "email": "afiszee@gmail.com"
+  },
+  "target": {
+    "CNAME": {
+      "name": "whenya",
+      "value": "pyz24.github.io"
+    }
+  },
+  "proxied": true
+}
