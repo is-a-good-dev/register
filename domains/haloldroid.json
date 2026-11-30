@@ -6,9 +6,8 @@
   },
   "target": {
     "CNAME": {
-      "": "ghs.google.com",
-      "www": "ghs.google.com",
-      "e2xlfu7vzrkn": "gv-di5y7q2ades3py.dv.googlehosted.com"
+      "name": "haloldroid",
+      "value": "ghs.google.com"
     }
   },
   "proxied": false
