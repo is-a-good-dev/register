@@ -1,0 +1,14 @@
+{
+  "repo": "https://github.com/feiyuan14-ux/fy14-site",
+  "owner": {
+    "username": "feiyuan14-ux",
+    "email": "feiyuan14@gmail.com"
+  },
+  "target": {
+    "CNAME": {
+      "name": "feiyuan14",
+      "value": "feiyuan14.netlify.app"
+    }
+  },
+  "proxied": false
+}
