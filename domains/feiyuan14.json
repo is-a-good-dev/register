@@ -1,0 +1,13 @@
+{
+  "owner": {
+    "username": "feiyuan14-ux",
+    "email": "feiyuan14@gmail.com"
+  },
+  "target": {
+    "CNAME": {
+      "name": "feiyuan14",
+      "value": "feiyuan14-ux.github.io"
+    }
+  },
+  "proxied": false
+}
