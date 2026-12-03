@@ -3,7 +3,11 @@
     "username": "feiyuan14-ux",
     "email": "feiyuan14@gmail.com"
   },
-  "records": {
-    "CNAME": "feiyuan14-ux.github.io"
-  }
+  "target": {
+    "CNAME": {
+      "name": "feiyuan14",
+      "value": "feiyuan14-ux.github.io"
+    }
+  },
+  "proxied": false
 }
