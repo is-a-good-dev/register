@@ -1,0 +1,14 @@
+{
+  "repo": "",
+  "owner": {
+    "username": "ahmedkhater406",
+    "email": "khater2010a@gmail.com"
+  },
+  "target": {
+    "CNAME": {
+      "name": "ahmedkhater",
+      "value": "geo.surge.world"
+    }
+  },
+  "proxied": false
+}
