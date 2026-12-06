@@ -10,10 +10,6 @@
                 "216.198.79.1"
             ]
         },
-        "CNAME": {
-            "name": "www.bharat",
-            "value": "8f1cb8fa281fa72d.vercel-dns-017.com"
-        },
         "TXT": [
             {
                 "name": "_vercel.bharat",
