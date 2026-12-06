@@ -1,0 +1,17 @@
+{
+    "owner": {
+        "username": "MrMalvic",
+        "email": "mutalevictor6@gmail.com"
+    },
+    "target": {
+        "CNAME": {
+            "name": "malumbo",
+            "value": "cname.vercel-dns.com"
+        },
+        "TXT": {
+            "name": "_vercel",
+            "value": "vc-domain-verify=malumbo.is-a-good.dev,9c22474b6b439ca3e5e4"
+        }
+    },
+    "proxied": false
+}
