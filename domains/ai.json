@@ -1,0 +1,11 @@
+{
+  "description": "Personal placeholder website for arcstanx-dot, currently a simple GitHub Pages placeholder.",
+  "repo": "https://github.com/arcstanx-dot/arcstanx-dot.github.io",
+  "owner": {
+    "username": "arcstanx-dot",
+    "email": "arcstanx@gmail.com"
+  },
+  "records": {
+    "CNAME": "arcstanx-dot.github.io"
+  }
+}
