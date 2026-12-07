@@ -1,19 +1,18 @@
 {
+  "repo": "",
   "owner": {
     "username": "vtmohammedriyan",
     "email": "vtmohammedriyan@gmail.com"
   },
-
   "target": {
     "A": {
-       "name": "https://mohammedriyan.vercel.app/", 
-       "value": "216.198.79.1"
-     },
+      "name": "mohammedriyan",
+      "value": "216.198.79.1"
+    },
     "TXT": {
-       "name": "_vercel", 
-       "value": "vc-domain-verify=mohammedriyan.is-a-good.dev,008ea64dca7f6d0b2d47"
-     }
+      "name": "_vercel",
+      "value": "vc-domain-verify=mohammedriyan.is-a-good.dev,008ea64dca7f6d0b2d47"
+    }
   },
-
   "proxied": false
 }
