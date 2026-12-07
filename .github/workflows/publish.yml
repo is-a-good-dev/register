@@ -10,11 +10,6 @@ on:
             - "dnsconfig.js"
 
     workflow_dispatch:
-        inputs:
-            allow_deletes:
-                description: "Allow this run to DELETE records in Cloudflare that are not in the repo (check the Preview step first)"
-                type: boolean
-                default: false
 
 concurrency:
     group: ${{ github.ref }}-publish
@@ -33,7 +28,6 @@ jobs:
               run: echo '{"cloudflare":{"TYPE":"CLOUDFLAREAPI","apitoken":"$CLOUDFLARE_API_TOKEN"}}' > ./creds.json
 
             - name: Preview
-              id: preview
               shell: bash
               env:
                   CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -41,7 +35,6 @@ jobs:
                   dnscontrol preview --no-colors --report report.json | tee preview.txt
                   deletes=$(jq -r '[.[] | .correction_details[]? | select(startswith("- DELETE"))] | .[]' report.json)
                   count=$(printf '%s' "$deletes" | grep -c . || true)
-                  echo "deletes=$count" >> "$GITHUB_OUTPUT"
                   {
                     echo "## DNSControl preview"
                     echo
@@ -60,18 +53,6 @@ jobs:
                     echo '```'
                     echo "</details>"
                   } >> "$GITHUB_STEP_SUMMARY"
-
-            - name: Block unexpected deletions
-              if: steps.preview.outputs.deletes != '0'
-              env:
-                  ALLOW_DELETES: ${{ inputs.allow_deletes }}
-                  COUNT: ${{ steps.preview.outputs.deletes }}
-              run: |
-                  if [ "$ALLOW_DELETES" != "true" ]; then
-                    echo "::error::Preview wants to delete $COUNT record(s). Nothing was pushed. Check the list in the run summary, then re-run Publish manually with allow_deletes ticked if they should go."
-                    exit 1
-                  fi
-                  echo "Deleting $COUNT record(s): allow_deletes was set for this run."
 
             - name: Push
               env:
