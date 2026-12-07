@@ -68,4 +68,5 @@ for (var subdomain in allDomains) {
 commit.push(IGNORE("*", "MX", "*"));
 
 // Commit all DNS records
-D("is-a-good.dev", NewRegistrar("none"), DnsProvider(NewDnsProvider("cloudflare")), commit);
+// TTL 1 = "Auto" in Cloudflare, which is what every record already uses
+D("is-a-good.dev", NewRegistrar("none"), DnsProvider(NewDnsProvider("cloudflare")), DefaultTTL(1), commit);
