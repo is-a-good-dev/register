@@ -3,7 +3,11 @@
     "username": "Puneet-devworks",
     "email": "puneet.devdomain@gmail.com"
   },
-  "record": {
-    "CNAME": "puneet-devworks.github.io"
-  }
+  "target": {
+    "CNAME": {
+      "name": "puneet",
+      "value": "puneet-devworks.github.io"
+    }
+  },
+  "proxied": false
 }
