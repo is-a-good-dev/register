@@ -1,0 +1,14 @@
+{
+    "owner": {
+        "username": "cnyc6n",
+        "email": "cnyc6n@outlook.com"
+    },
+
+    "target": {
+        "CNAME": {
+            "name": "yc6n",
+            "value": "my-website-75s.pages.dev"
+        }
+    },
+    "proxied": false
+}

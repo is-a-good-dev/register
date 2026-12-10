@@ -1,0 +1,26 @@
+name: Set up DNSControl
+description: Install a pinned, checksum-verified DNSControl release.
+
+inputs:
+    version:
+        description: DNSControl version (without the leading v)
+        default: "5.11.0"
+    sha256:
+        description: SHA-256 of dnscontrol_<version>_linux_amd64.tar.gz (from the release's checksums.txt)
+        default: "4e70606466e0cf16249aa5f55cd800b33a9b20cf36aa386aab256106a6c69e9b"
+
+runs:
+    using: composite
+    steps:
+        - name: Install DNSControl
+          shell: bash
+          env:
+              VERSION: ${{ inputs.version }}
+              SHA256: ${{ inputs.sha256 }}
+          run: |
+              curl -fsSL -o "$RUNNER_TEMP/dnscontrol.tar.gz" \
+                "https://github.com/DNSControl/dnscontrol/releases/download/v${VERSION}/dnscontrol_${VERSION}_linux_amd64.tar.gz"
+              echo "${SHA256}  $RUNNER_TEMP/dnscontrol.tar.gz" | sha256sum -c -
+              tar -xzf "$RUNNER_TEMP/dnscontrol.tar.gz" -C "$RUNNER_TEMP" dnscontrol
+              sudo install -m 0755 "$RUNNER_TEMP/dnscontrol" /usr/local/bin/dnscontrol
+              dnscontrol version

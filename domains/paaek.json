@@ -1,0 +1,14 @@
+{
+  "repo": "https://github.com/ItsFLoweS/kekla",
+  "owner": {
+    "username": "ItsFLoweS",
+    "email": "matveyefimov457@gmail.com"
+  },
+  "target": {
+    "CNAME": {
+      "name": "paaek",
+      "value": "itsflowes.github.io"
+    }
+  },
+  "proxied": false
+}

@@ -6,6 +6,7 @@ on:
         paths:
             - "domains/*"
             - ".github/workflows/publish.yml"
+            - ".github/actions/setup-dnscontrol/**"
             - "dnsconfig.js"
 
     workflow_dispatch:
@@ -21,12 +22,39 @@ jobs:
         steps:
             - uses: actions/checkout@v4
 
+            - uses: ./.github/actions/setup-dnscontrol
+
             - name: Generate creds.json
               run: echo '{"cloudflare":{"TYPE":"CLOUDFLAREAPI","apitoken":"$CLOUDFLARE_API_TOKEN"}}' > ./creds.json
 
-            - name: Publish
-              uses: koenrh/dnscontrol-action@v3
+            - name: Preview
+              shell: bash
               env:
                   CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-              with:
-                  args: --diff2 push
+              run: |
+                  dnscontrol preview --no-colors --report report.json | tee preview.txt
+                  deletes=$(jq -r '[.[] | .correction_details[]? | select(startswith("- DELETE"))] | .[]' report.json)
+                  count=$(printf '%s' "$deletes" | grep -c . || true)
+                  {
+                    echo "## DNSControl preview"
+                    echo
+                    echo "Records to delete: **$count**"
+                    if [ "$count" -gt 0 ]; then
+                      echo
+                      echo '```'
+                      echo "$deletes"
+                      echo '```'
+                    fi
+                    echo
+                    echo "<details><summary>Full preview</summary>"
+                    echo
+                    echo '```'
+                    cat preview.txt
+                    echo '```'
+                    echo "</details>"
+                  } >> "$GITHUB_STEP_SUMMARY"
+
+            - name: Push
+              env:
+                  CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+              run: dnscontrol push --no-colors

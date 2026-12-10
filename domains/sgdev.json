@@ -1,0 +1,17 @@
+{
+  "owner": {
+    "username": "sgdev",
+    "email": "admin@sgdev.qd.je"
+  },
+  "target": {
+    "A": {
+      "name": "sgdev",
+      "value": ["216.198.79.1"]
+    },
+    "TXT": {
+      "name": "_vercel",
+      "value": "vc-domain-verify=sgdev.is-a-good.dev,f09e9ccb1bafb6422bdc"
+    }
+  },
+  "proxied": false
+}
