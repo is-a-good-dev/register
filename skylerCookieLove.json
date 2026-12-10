@@ -1,0 +1,14 @@
+{
+  "owner": {
+    "username": "skylerCookieLove",
+    "email": "213577722+skylerCookieLove@users.noreply.github.com"
+  },
+  "domain": "ha-hauptquartier.is-a-good.dev",
+  "target": {
+    "NS": {
+      "name": "ha-hauptquartier",
+      "value": ["cameron.ns.cloudflare.com", "sharon.ns.cloudflare.com"]
+    }
+  },
+  "proxied": false
+}
