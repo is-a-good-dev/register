@@ -5,9 +5,9 @@
   },
   "domain": "ha-hauptquartier.is-a-good.dev",
   "target": {
-    "NS": {
+    "CNAME": {
       "name": "ha-hauptquartier",
-      "value": ["cameron.ns.cloudflare.com", "sharon.ns.cloudflare.com"]
+      "value": "DEINE-TUNNEL-ID.cfargotunnel.com"
     }
   },
   "proxied": false
