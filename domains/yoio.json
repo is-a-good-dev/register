@@ -1,0 +1,17 @@
+{
+    "repo": "https://github.com/bitchballout/yoio-bot",
+
+    "owner": {
+        "username": "bitchballout",
+        "email": "max928797@gmail.com"
+    },
+
+    "target": {
+        "CNAME": {
+            "name": "yoio",
+            "value": "yoio-2tq.pages.dev"
+        }
+    },
+
+    "proxied": false
+}
