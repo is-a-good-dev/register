@@ -1,13 +1,13 @@
 {
-    "domain": "hurry",
     "owner": {
         "username": "w3275153832",
         "email": "w3275153832@gmail.com"
     },
-    "description": "Personal website",
-    "repo": "https://github.com/w3275153832/w3275153832.github.io",
-    "record": {
-        "CNAME": "w3275153832.github.io"
+    "target": {
+        "CNAME": {
+            "name": "hurry",
+            "value": "w3275153832.github.io"
+        }
     },
     "proxied": false
 }
