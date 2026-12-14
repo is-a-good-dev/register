@@ -1,1 +1,14 @@
-
+{
+  "repo": "",
+  "owner": {
+    "username": "akash14102006",
+    "email": ""
+  },
+  "target": {
+    "CNAME": {
+      "name": "akash",
+      "value": ""
+    }
+  },
+  "proxied": false
+}
