@@ -2,12 +2,16 @@
   "repo": "",
   "owner": {
     "username": "akash14102006",
-    "email": ""
+    "email": "akashanitha2005@gmail.com"
   },
   "target": {
     "CNAME": {
       "name": "akash",
-      "value": ""
+      "value": "56da527214ef7088.vercel-dns-017.com"
+    },
+    "TXT": {
+      "name": "_vercel",
+      "value": "vc-domain-verify=akash.is-a-good.dev,3228493f0f7220014ec3"
     }
   },
   "proxied": false
