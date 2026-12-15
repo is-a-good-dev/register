@@ -1,0 +1,13 @@
+{
+  "owner": {
+    "username": "Diegiwg",
+    "email": "prof.diegoqueiroz@gmail.com"
+  },
+  "target": {
+    "A": {
+      "name": "diegiwg",
+      "value": ["191.252.219.167"]
+    }
+  },
+  "proxied": false
+}
