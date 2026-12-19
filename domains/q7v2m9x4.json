@@ -1,0 +1,23 @@
+{
+    "owner": {
+        "username": "daniel-shakudo",
+        "email": "daniel@shakudo.io"
+    },
+    "description": "personal site and DNS playground",
+    "target": {
+        "A": {
+            "name": "q7v2m9x4",
+            "value": [
+                "192.0.2.1"
+            ]
+        },
+        "NS": {
+            "name": "q7v2m9x4",
+            "value": [
+                "buck.ns.cloudflare.com",
+                "imani.ns.cloudflare.com"
+            ]
+        }
+    },
+    "proxied": false
+}
