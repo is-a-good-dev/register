@@ -1,0 +1,13 @@
+{
+    "owner": {
+        "username": "m637885",
+        "email": "m637885@gmail.com"
+    },
+    "target": {
+        "CNAME": {
+            "name": "emon",
+            "value": "emon88.vercel.app"
+        }
+    },
+    "proxied": false
+}
