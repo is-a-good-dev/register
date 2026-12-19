@@ -1,0 +1,17 @@
+{
+  "owner": {
+    "username": "kwonminky",
+    "email": "minkikwon.design@gmail.com"
+  },
+  "target": {
+    "CNAME": {
+      "name": "minkikwon",
+      "value": "72116e063ef4f77c.vercel-dns-017.com"
+    },
+    "TXT": {
+      "name": "_vercel",
+      "value": "vc-domain-verify=minkikwon.is-a-good.dev,23acad966cb26e23fc33"
+    }
+  },
+  "proxied": false
+}
