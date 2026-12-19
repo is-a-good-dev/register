@@ -1,0 +1,13 @@
+{
+  "owner": {
+    "username": "Puneet-devworks",
+    "email": "puneet.devdomain@gmail.com"
+  },
+  "target": {
+    "CNAME": {
+      "name": "puneet",
+      "value": "puneet-devworks.github.io"
+    }
+  },
+  "proxied": false
+}
