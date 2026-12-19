@@ -1,0 +1,13 @@
+{
+    "owner": {
+        "username": "Huangqingsen021110",
+        "email": "h13110981083@gmail.com"
+    },
+    "target": {
+        "CNAME": {
+            "name": "qinglab",
+            "value": "huangqingsen021110.github.io"
+        }
+    },
+    "proxied": false
+}
