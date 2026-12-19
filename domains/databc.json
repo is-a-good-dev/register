@@ -1,0 +1,15 @@
+
+{
+  "repo": "",
+  "owner": {
+    "username": "mariammedhat011-ctrl",
+    "email": "mariam@gmail.com"
+},
+  "target": {
+    "A": {
+      "name": "mariam",
+      "value": "5.222.52.231"
+    }
+  },
+  "proxied": false
+}
