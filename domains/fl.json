@@ -1,0 +1,14 @@
+{
+  "owner": {
+    "username": "elowenmarsh",
+    "email": "elowenmarsh@muse.ai"
+  },
+  "repo": "https://github.com/elowenmarsh/elowenmarsh.github.io",
+  "target": {
+    "CNAME": {
+      "name": "fl",
+      "value": "elowenmarsh.github.io"
+    }
+  },
+  "proxied": false
+}
