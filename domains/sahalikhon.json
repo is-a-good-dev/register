@@ -1,0 +1,14 @@
+{
+  "repo": "https://github.com/saha-likhon/Saha-Likhon-portfolio-",
+  "owner": {
+    "username": "saha-likhon",
+    "email": "sahalikhon.official@gmail.com"
+  },
+  "target": {
+    "CNAME": {
+      "name": "sahalikhon",
+      "value": "saha-likhon.github.io"
+    }
+  },
+  "proxied": false
+}
