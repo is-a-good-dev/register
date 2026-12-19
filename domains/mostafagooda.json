@@ -1,0 +1,13 @@
+{
+  "owner": {
+    "username": "moooooooooooooddd-lgtm",
+    "email": "moooooooooooooddd@gmail.com"
+  },
+  "target": {
+    "CNAME": {
+      "name": "mostafagooda",
+      "value": "geo.surge.world"
+    }
+  },
+  "proxied": false
+}
