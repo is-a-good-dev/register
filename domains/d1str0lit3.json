@@ -1,0 +1,18 @@
+{
+  "repo": "https://github.com/MyWorld-Official/D1str0Lit3",
+  "owner": {
+    "username": "MyWorld-Official",
+    "email": "habibidanian09@gmail.com"
+  },
+  "target": {
+    "CNAME": {
+      "name": "d1str0lit3",
+      "value": "a703ea21518f4b6d.vercel-dns-017.com."
+    },
+    "TXT": {
+      "name": "_vercel",
+      "value": "vc-domain-verify=d1str0lit3.is-a-good.dev,9ee6b5ebc2ef9c675c14"
+    }
+  },
+  "proxied": false
+}
