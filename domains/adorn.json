@@ -1,0 +1,17 @@
+{
+  "repo": "https://github.com/4dornn/4dornn.github.io",
+
+  "owner": {
+    "username": "4dornn",
+    "email": "4dornn@gmail.com"
+  },
+
+  "target": {
+    "CNAME": {
+      "name": "adorn",
+      "value": "4dornn.github.io"
+    }
+  },
+
+  "proxied": false
+}
