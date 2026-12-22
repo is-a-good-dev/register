@@ -1,0 +1,18 @@
+{
+  "repo": "",
+  "owner": {
+    "username": "Ansari-Maaz",
+    "email": "ansarimaaz1710@gmail.com"
+  },
+  "target": {
+    "CNAME": {
+      "name": "maaz",
+      "value": "f9e4b74f58ad7b72.vercel-dns-017.com"
+    },
+    "TXT": {
+      "name": "_vercel",
+      "value": "vc-domain-verify=maaz.is-a-good.dev,5f983a944e77e56618e1"
+    }
+  },
+  "proxied": false
+}
