@@ -1,0 +1,14 @@
+{
+    "repo": "https://github.com/xiayuQAQ/sakura-xia",
+    "owner": {
+        "username": "xiayuQAQ",
+        "email": "udhdgcddh@163.com"
+    },
+    "target": {
+        "CNAME": {
+            "name": "sakura-xia",
+            "value": "xiayuQAQ.github.io"
+        }
+    },
+    "proxied": false
+}
