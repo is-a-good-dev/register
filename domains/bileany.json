@@ -1,0 +1,15 @@
+
+{
+  "repo": "https://github.com/jdkffreustn-oss/jdkffreustn-oss.github.io",
+  "owner": {
+    "username": "jdkffreustn-oss",
+    "email": "jdkffreustn@gmail.com"
+  },
+  "target": {
+    "CNAME": {
+      "name": "bileany",
+      "value": "jdkffreustn-oss.github.io"
+    }
+  },
+  "proxied": false
+}
