@@ -1,0 +1,13 @@
+{
+    "owner": {
+        "username": "lingpingsdoll",
+        "email": "12761447+lingpingsdoll@users.noreply.github.com"
+    },
+    "target": {
+        "CNAME": {
+            "name": "lpdid",
+            "value": "lpdid.pages.dev"
+        }
+    },
+    "proxied": false
+}
