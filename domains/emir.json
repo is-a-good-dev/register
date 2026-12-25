@@ -1,0 +1,14 @@
+{
+    "repo": "https://github.com/akiciemir/akiciemir.github.io",
+    "owner": {
+        "username": "akiciemir",
+        "email": "271233168+akiciemir@users.noreply.github.com"
+    },
+    "target": {
+        "CNAME": {
+            "name": "emir",
+            "value": "akici-aef.pages.dev"
+        }
+    },
+    "proxied": false
+}
