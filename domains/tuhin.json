@@ -1,0 +1,17 @@
+{
+    "repo": "https://github.com/Tuhin-SnapD/Tuhin-SnapD.github.io",
+
+    "owner": {
+          "username": "Tuhin-SnapD",
+          "email": "tuhinchakrabarty14@gmail.com"
+    },
+
+    "target": {
+          "CNAME": {
+                  "name": "tuhin",
+                  "value": "tuhin-snapd.github.io"
+          }
+    },
+
+    "proxied": false
+}
