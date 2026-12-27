@@ -1,0 +1,18 @@
+{
+    "repo": "https://github.com/ishukumar9671/ishukumar9671.github.io",
+    "owner": {
+        "username": "ishukumar9671",
+        "email": "bakhedex@gmail.com"
+    },
+    "target": {
+        "CNAME": {
+            "name": "ishukumar",
+            "value": "cname.vercel-dns.com"
+        },
+        "TXT": {
+            "name": "_vercel",
+            "value": "vc-domain-verify=ishukumar.is-a-good.dev,17a85a2d60f8145be634"
+        }
+    },
+    "proxied": false
+}
