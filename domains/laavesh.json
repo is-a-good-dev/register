@@ -1,0 +1,17 @@
+{
+  "repo": "https://github.com/aviiciii/portfolio-v2",
+
+  "owner": {
+    "username": "aviiciii",
+    "email": "laavesh1@gmail.com"
+  },
+
+  "target": {
+    "CNAME": {
+       "name": "laavesh",
+       "value": "aviiciii.github.io"
+     }
+  },
+
+  "proxied": false
+}
