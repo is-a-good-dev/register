@@ -1,0 +1,18 @@
+{
+    "owner": {
+        "username": "najiezzeldien",
+        "email": "najiezzeldien16@gmail.com"
+    },
+    "target": {
+        "A": {
+            "name": "najiezzeldien",
+            "value": [
+                "185.199.108.153",
+                "185.199.109.153",
+                "185.199.110.153",
+                "185.199.111.153"
+            ]
+        }
+    },
+    "proxied": false
+}
