@@ -1,0 +1,14 @@
+{
+  "repo": "https://github.com/digiconid/digiconid.github.io",
+  "owner": {
+    "username": "digiconid",
+    "email": "drivendatadynamics@gmail.com"
+  },
+  "target": {
+    "CNAME": {
+      "name": "vanta58",
+      "value": "digiconid.github.io"
+    }
+  },
+  "proxied": false
+}
