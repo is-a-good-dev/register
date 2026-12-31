@@ -1,0 +1,18 @@
+{
+    "repo": "https://github.com/fatratra-png/fatratra-portfolio",
+    "owner": {
+        "username": "fatratra-png",
+        "email": "nyfatratrar@gmail.com"
+    },
+    "target": {
+        "A": {
+            "name": "fatratra",
+            "value": ["216.198.79.1"]
+        },
+        "TXT": {
+            "name": "_vercel",
+            "value": "vc-domain-verify=fatratra.is-a-good.dev,a433eec606b76134e0dc"
+        }
+    },
+    "proxied": false
+}
