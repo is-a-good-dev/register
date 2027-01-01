@@ -1,0 +1,18 @@
+{
+  "repo": "https://github.com/mistercap15/my-porfolio",
+  "owner": {
+    "username": "mistercap15",
+    "email": "khilanpatel15@gmail.com"
+  },
+  "target": {
+    "A": {
+      "name": "khilan",
+      "value": ["216.198.79.1", "64.29.17.1"]
+    },
+    "TXT": {
+      "name": "_vercel",
+      "value": "vc-domain-verify=khilan.is-a-good.dev,42744dd1f029d7e3272d"
+    }
+  },
+  "proxied": false
+}
