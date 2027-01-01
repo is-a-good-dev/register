@@ -1,0 +1,14 @@
+{
+    "owner": {
+        "username": "therealslimshady23",
+        "email": "raghavkhanna0072@gmail.com"
+    },
+
+    "target": {
+        "CNAME": {
+            "name": "raghavkhanna",
+            "value": "raghavkhanna.pages.dev"
+        }
+    },
+    "proxied": false
+}
