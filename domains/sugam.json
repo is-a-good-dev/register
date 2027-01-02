@@ -1,0 +1,14 @@
+{
+    "repo": "https://github.com/Sugamdeol",
+    "owner": {
+        "username": "Sugamdeol",
+        "email": "deolsugam@gmail.com"
+    },
+    "target": {
+        "CNAME": {
+            "name": "sugam",
+            "value": "cname.vercel-dns.com"
+        }
+    },
+    "proxied": false
+}
